@@ -11,7 +11,7 @@ All objects carry a unique, case-sensitive name. An object may not share a name 
 SBC data must start with the magic number `0xB10BFE57`. If it does not, it is considered invalid.
 
 ### Everything Else
-The remainder of the data following the magic number consists only of raw objects. There is container structure for the raw data.
+The remainder of the data following the magic number consists only of raw objects. There is no container structure for the raw data.
 
 ### Tags
 Objects are defined via byte tags. The available tags as well as their functions are described in the below table.
