@@ -29,7 +29,7 @@ Each group object must start with a `GROUP` tag. Immediately following this must
 Each group object must be paired to an `END` tag at the conclusion of its payload (think of XML). There exists a difference of one hierarchy level between the data on either side of this tag.
 
 #### Blobs
-Each blob object must start with a `BLOB` tag. Immeduately following this must be a [name structure](#Name-Structures) (described below), followed by an unsigned 4-byte integer representing the length of this blob's data in bytes (not including the bytes for the tag, name, and length). The tag is considered closed once the specified number of bytes has been read.
+Each blob object must start with a `BLOB` tag. Immeduately following this must be a [name structure](#Name-Structures) (described below), followed by an unsigned 4-byte integer representing the length of this blob's data in bytes (not including the bytes for the tag, name, and length). The tag is considered closed once the specified number of bytes have been read.
 
 ### Name Structures
 All objects contain a name structure at their start. This consists first of the length in bytes of the object's unqualified name as a UTF-8 string, stored in 2 bytes as an unsigned integer. Following this is the UTF-8-encoded string itself.
