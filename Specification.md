@@ -4,7 +4,7 @@ Data encoded in the SBC format is divided into sections, called *objects*. These
 
 *Blobs* are self-explanatory; they're simply a chunk of arbitrary binary data. *Groups* are a higher-level concept. They may contain child objects: either blobs, additional sub-groups, or any combination of the two. Groups may be nested virtually infinitely so long as they contain at least one blob at the deepest level.
 
-All objects carry a unique, case-sensitive name. An object may not share a name with any other object on its same hierarchy level. This does not apply to objects on different hierarchy levels. As a result of these requirements, each object may be uniquely identified within the data chunk via its qualified name (fabricated from the object's name as well as its parents' names).
+All objects carry a unique, case-sensitive name. An object may not share a name with any other object with the same parent hierarchy. As a result of these requirements, each object may be unambiguously identified within the data chunk via its qualified name (fabricated from the object's name as well as its parents' names).
 
 ## Binary Format
 ### Magic Number
